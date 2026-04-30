@@ -1,0 +1,12 @@
+---
+:id: 372487261
+:submitters:
+- :name: Yichi Zhang
+  :email: yc-z@berkeley.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2025-11-22 10:02:25.502200000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2025-11-22 02:02:25.502200000 Z
+:status: processed
+:score: 22.0
